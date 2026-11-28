@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-28T03:38:23Z",
+ "updated_at": "2026-11-28T20:39:43Z",
  "ok": true,
  "error": "primary blocked (fallback: no new reset)",
  "reset_today": false,
- "last_checked": "2026-11-28T03:38:23Z",
+ "last_checked": "2026-11-28T20:39:43Z",
  "last_reset": {
   "text": "Banked reset is online",
   "date": "2026-11-26 07:26 UTC",
