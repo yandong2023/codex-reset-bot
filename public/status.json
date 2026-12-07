@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-07T10:03:44Z",
+ "updated_at": "2026-12-07T23:55:13Z",
  "ok": true,
  "error": "primary blocked (fallback: no new reset)",
  "reset_today": false,
- "last_checked": "2026-12-07T10:03:44Z",
+ "last_checked": "2026-12-07T23:55:13Z",
  "last_reset": {
   "text": "My dot just confirmed that the reset is done",
   "date": "2026-12-03 07:47 UTC",
