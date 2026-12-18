@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-17T22:37:04Z",
+ "updated_at": "2026-12-18T01:51:38Z",
  "ok": true,
  "error": "primary blocked (fallback: no new reset)",
  "reset_today": false,
- "last_checked": "2026-12-17T22:37:04Z",
+ "last_checked": "2026-12-18T01:51:38Z",
  "last_reset": {
   "text": "Happy GPT-6.3 Astra day. Reset landed.",
   "date": "2026-12-12 04:09 UTC",
