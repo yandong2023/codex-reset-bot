@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-19T20:41:26Z",
+ "updated_at": "2026-12-19T23:38:31Z",
  "ok": true,
- "error": "primary blocked (fallback: no new reset)",
- "reset_today": false,
- "last_checked": "2026-12-19T20:41:26Z",
+ "error": "primary blocked; fallback detected",
+ "reset_today": true,
+ "last_checked": "2026-12-19T23:38:31Z",
  "last_reset": {
-  "text": "Happy GPT-6.3 Astra day. Reset landed.",
-  "date": "2026-12-12 04:09 UTC",
-  "link": "https://x.com/thsottiaux/status/2131602423676641488",
-  "zh": "GPT-6.3 Astra 快乐日。重置已到位。",
+  "text": "Back to 100%. What will you do this weekend?",
+  "date": "2026-12-19 22:21 UTC",
+  "link": "https://x.com/thsottiaux/status/2134413765903069224",
+  "zh": "回到 100% 了。这个周末你打算做什么？",
   "reason": "fallback_source+verified_fxtwitter",
-  "ts": 1797048595
+  "ts": 1797718871
  },
  "source": "https://xcancel.com/thsottiaux",
  "handle": "@thsottiaux"
