@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-20T22:09:03Z",
+ "updated_at": "2026-12-21T01:24:26Z",
  "ok": true,
  "error": "primary blocked (fallback: no new reset)",
- "reset_today": true,
- "last_checked": "2026-12-20T22:09:03Z",
+ "reset_today": false,
+ "last_checked": "2026-12-21T01:24:26Z",
  "last_reset": {
   "text": "Back to 100%. What will you do this weekend?",
   "date": "2026-12-19 22:21 UTC",
