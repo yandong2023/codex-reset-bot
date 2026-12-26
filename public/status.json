@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-25T19:58:23Z",
+ "updated_at": "2026-12-26T10:43:10Z",
  "ok": true,
- "error": "primary blocked (fallback: no new reset)",
- "reset_today": false,
- "last_checked": "2026-12-25T19:58:23Z",
+ "error": "primary blocked; fallback detected",
+ "reset_today": true,
+ "last_checked": "2026-12-26T10:43:10Z",
  "last_reset": {
-  "text": "Back to 100%. What will you do this weekend?",
-  "date": "2026-12-19 22:21 UTC",
-  "link": "https://x.com/thsottiaux/status/2134413765903069224",
-  "zh": "回到 100% 了。这个周末你打算做什么？",
+  "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+  "date": "2026-12-25 22:49 UTC",
+  "link": "https://x.com/thsottiaux/status/2136595292728484104",
+  "zh": "大部分已生效。第二次重置将于明天太平洋时间下午4点前到位。祝节日快乐。",
   "reason": "fallback_source+verified_fxtwitter",
-  "ts": 1797718871
+  "ts": 1798238988
  },
  "source": "https://xcancel.com/thsottiaux",
  "handle": "@thsottiaux"
