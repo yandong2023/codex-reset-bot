@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-26T10:43:10Z",
+ "updated_at": "2026-12-26T16:42:56Z",
  "ok": true,
- "error": "primary blocked; fallback detected",
+ "error": "primary blocked (fallback: no new reset)",
  "reset_today": true,
- "last_checked": "2026-12-26T10:43:10Z",
+ "last_checked": "2026-12-26T16:42:56Z",
  "last_reset": {
   "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
   "date": "2026-12-25 22:49 UTC",
