@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-27T06:10:39Z",
+ "updated_at": "2026-12-27T13:45:05Z",
  "ok": true,
- "error": "primary blocked; fallback detected",
+ "error": "primary blocked (fallback: no new reset)",
  "reset_today": true,
- "last_checked": "2026-12-27T06:10:39Z",
+ "last_checked": "2026-12-27T13:45:05Z",
  "last_reset": {
   "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
   "date": "2026-12-27 01:21 UTC",
