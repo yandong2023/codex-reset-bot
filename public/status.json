@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-30T07:29:01Z",
+ "updated_at": "2026-12-30T15:25:55Z",
  "ok": true,
- "error": "fallback saw new id but fxtwitter text is not a reset",
+ "error": "primary blocked; fallback detected",
  "reset_today": false,
- "last_checked": "2026-12-30T07:29:01Z",
+ "last_checked": "2026-12-30T15:25:55Z",
  "last_reset": {
-  "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
-  "date": "2026-12-27 01:21 UTC",
-  "link": "https://x.com/thsottiaux/status/2136995950824673692",
-  "zh": "另外，重置稍微卡了一下，但现在已完成。明天还有一次重置来庆祝节日。太平洋时间下午4点前到位。",
+  "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+  "date": "2026-12-28 00:04 UTC",
+  "link": "https://x.com/thsottiaux/status/2137338978378641753",
+  "zh": "今天太平洋标准时间下午4点，某个按钮被按下了。全球大约需要10-15分钟才会注意到。",
   "reason": "fallback_source+verified_fxtwitter",
-  "ts": 1798334512
+  "ts": 1798416296
  },
  "source": "https://xcancel.com/thsottiaux",
  "handle": "@thsottiaux"
