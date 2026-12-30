@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-30T00:52:36Z",
+ "updated_at": "2026-12-30T07:29:01Z",
  "ok": true,
  "error": "fallback saw new id but fxtwitter text is not a reset",
  "reset_today": false,
- "last_checked": "2026-12-30T00:52:36Z",
+ "last_checked": "2026-12-30T07:29:01Z",
  "last_reset": {
   "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
   "date": "2026-12-27 01:21 UTC",
