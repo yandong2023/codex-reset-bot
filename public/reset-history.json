@@ -527,5 +527,14 @@
   "type": "standard",
   "zh": "今天太平洋时间下午4点，有东西被按下了。世界需要10到15分钟才会注意到。",
   "utc": "Dec 28, 2026 · 12:04 AM UTC"
+ },
+ {
+  "date": "2026-12-30",
+  "link": "https://x.com/thsottiaux/status/2138488687654748540",
+  "ts": 1798690408,
+  "text": "I want to say that we’re sorry.\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+  "type": "standard",
+  "zh": "我想说声抱歉。我们12月发布的东西太多了，本应更加透明。几周内接连推出GPT-6.3 Astra、原生音视频理解、Codex持久模式、Skydive、GPT-Live-1.2和GPT-Ada，实在过于密集，无论出于什么原因。我们给了Astra三倍用量，随后我发现这个数字正在",
+  "utc": "Dec 31, 2026 · 04:13 AM UTC"
  }
 ]
