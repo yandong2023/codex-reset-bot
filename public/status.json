@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-31T02:01:19Z",
+ "updated_at": "2026-12-31T22:56:19Z",
  "ok": true,
  "error": "primary blocked (fallback: no new reset)",
  "reset_today": false,
- "last_checked": "2026-12-31T02:01:19Z",
+ "last_checked": "2026-12-31T22:56:19Z",
  "last_reset": {
   "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
   "date": "2026-12-28 00:04 UTC",
