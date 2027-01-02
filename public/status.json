@@ -1,9 +1,9 @@
 {
- "updated_at": "2027-01-01T19:13:28Z",
+ "updated_at": "2027-01-02T00:50:27Z",
  "ok": true,
  "error": "primary blocked (fallback: no new reset)",
  "reset_today": true,
- "last_checked": "2027-01-01T19:13:28Z",
+ "last_checked": "2027-01-02T00:50:27Z",
  "last_reset": {
   "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
   "date": "2027-01-01 01:10 UTC",
